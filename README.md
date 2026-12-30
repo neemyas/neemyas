@@ -20,10 +20,6 @@ streaming technology, backend services and AI-powered solutions.
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
 ### 🤖 NemoBot
 
 Android app **published on Google Play** that answers WhatsApp customers automatically, right from the business owner's phone.
@@ -36,8 +32,6 @@ Android app **published on Google Play** that answers WhatsApp customers automat
 
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Download_NemoBot-8B5CF6?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.nemobot.android)
 
-    </td>
-    <td width="50%" valign="top">
 
 ### 🧠 NemoAI
 
@@ -51,9 +45,6 @@ AI assistant that runs in the browser — no install needed — with a **Jarvis-
 
 [![Try NemoAI](https://img.shields.io/badge/NemoAI-Try_it_live-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://nemoai-two.vercel.app)
 
-    </td>
-  </tr>
-</table>
 
 ### 📺 Nemo Streaming
 
@@ -77,12 +68,6 @@ My IPTV streaming platform for **Smart TVs, Android and Roku** — movies, serie
 ![Roku](https://img.shields.io/badge/Roku-662D91?style=for-the-badge&logo=roku&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=neemyas&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=neemyas&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 🤝 Connect with Me
 
